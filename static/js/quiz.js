@@ -1,32 +1,72 @@
+//--- VARIABILI UTENTE ---
 let attuale = 0;
+let punteggio = 0;
+let sbagli = 0; //Numero di sbagli per capitolo
+const punteggi = [100, 75, 50, 25, 0]; //punteggi in base agli sbagli 
+const penalitaIndizio = 30; //Punti da scalare se l'utente chiede l'indizio
+let richiesto = false; //Indica se è stato richiesto l'indizio
+
+//--- ELEMENTI PAGINA ---
 const titolo = document.getElementById("titolo");
 const argomento = document.getElementById("argomento");
 const testo = document.getElementById("testo");
 const domanda = document.getElementById("domanda");
 const input = document.getElementById("risposta");
 const errore = document.getElementById("errore");
+const indizio = document.getElementById("indizio");
+const campoPunteggio = document.getElementById("punteggio");
 
-titolo.textContent = scene[attuale].titolo;
-argomento.textContent = scene[attuale].argomento;
-testo.textContent = scene[attuale].testo;
-domanda.textContent = scene[attuale].domanda;
+//--- PRIMA ASSEGNAZIONE ---
+caricaCapitolo()
 
+//--- INVIO RISPOSTA ---
 document.getElementById("modulo").onsubmit = (evento) => {
   evento.preventDefault();
   if (input.value.trim().toLowerCase() === scene[attuale].soluzione) {
     attuale++;
-    titolo.textContent = scene[attuale].titolo;
-    argomento.textContent = scene[attuale].argomento;
-    testo.textContent = scene[attuale].testo;
-    domanda.textContent = scene[attuale].domanda;
-    errore.textContent = "";
-    input.value = "";
+    aggiornaPunteggio();
+    caricaCapitolo();
   } else {
     errore.textContent = "Sbagliato, riprova.";
+    if (sbagli < 4) sbagli++; //Da 4 sbagli in su assegna 0 punti
   }
 };
 
+//--- INTRODUZIONE ---
 document.getElementById("inizia").onclick = () => {
   document.getElementById("intro").hidden = true;
   document.getElementById("quiz").hidden = false;
 };
+
+//--- RICHIESTA INDIZIO ---
+indizio.onclick = () => {
+  document.getElementById("descrizioneIndizio").textContent = "INDIZIO: " + scene[attuale].indizio;
+  document.getElementById("descrizioneIndizio").hidden = false;
+  indizio.textContent = "Indizio già richiesto";
+  indizio.disabled = true;
+  richiesto = true;
+}
+
+//--- AGGIUNTA PUNTI E AGGIORNAMENTO NEL DOM ---
+function aggiornaPunteggio(){
+  punteggio += punteggi[sbagli];
+  sbagli = 0;
+  if (richiesto){
+    punteggio -= penalitaIndizio;
+    richiesto = false;
+  } 
+  campoPunteggio.textContent = punteggio + " Punti";
+}
+
+//--- AGGIORNAMENTO DOM PER IL CAPITOLO NUOVO ---
+function caricaCapitolo(){
+  titolo.textContent = scene[attuale].titolo;
+  argomento.textContent = scene[attuale].argomento;
+  testo.textContent = scene[attuale].testo;
+  domanda.textContent = scene[attuale].domanda;
+  errore.textContent = "";
+  input.value = "";
+  document.getElementById("descrizioneIndizio").hidden = true;
+  indizio.textContent = "💡 Indizio (-30 punti)";
+  indizio.disabled = false;
+}

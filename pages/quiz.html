@@ -9,7 +9,6 @@
 </head>
 
 <body>
-
     <div id="intro">
         <p>Pantaleo De Santis ha 76 anni e vive a Venzone (UD) un piccolo paese del Friuli Venezia Giulia. È un uomo
             tranquillo, abituato alle vecchie abitudini: preferisce il giornale al telefono, le telefonate alle
@@ -30,6 +29,7 @@
     </div>
 
     <div id="quiz" hidden>
+        <div id="punteggio">0 Punti</div>
         <h1 id="titolo"></h1>
         <h3 id="argomento"></h3>
         <p id="testo"></p>
@@ -38,6 +38,8 @@
             <input id="risposta" autocomplete="off" placeholder="Scrivi cosa fai">
             <button>Invia</button>
         </form>
+        <p id="descrizioneIndizio" hidden></p>  
+        <button id="indizio">💡 Indizio (-30 punti)</button>
         <p id="errore"></p>
     </div>
 
