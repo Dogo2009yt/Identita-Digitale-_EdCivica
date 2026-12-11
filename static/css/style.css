@@ -1,6 +1,9 @@
 :root {
-    --main-blue: #0066CC;
+    --main-blue: #0d5fb8;
+    --main-blue-light: #1a73c9;
     --main-white: #F5F5F5;
+    --background-transparent: #f5f5f520;
+    --text-color: #020202;
 }
 
 body {
@@ -9,46 +12,252 @@ body {
     margin: 0;
     display: flex;
     flex-direction: column;
+    font-family: 'Inter', system-ui, sans-serif;
 }
 
+/* ---------- Navbar ---------- */
 .navbar {
-    
     background-color: var(--main-blue);
     min-height: 10vh;
 }
 
-.navbar-brand {
-    color: white;
+.navbar .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: white !important;
+}
+
+.navbar-brand img {
+    background-color: var(--background-transparent);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.navbar-brand h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.nav-link-custom {
+    color: var(--main-white);
+    text-decoration: none;
+    font-size: 1.3rem;
+}
+
+.nav-link-custom:hover {
+    text-decoration: underline;
+}
+
+.nav-sep {
+    color: var(--main-white);
+    font-size: 1.3rem;
+}
+
+/* ---------- Hero ---------- */
 .corpo {
     display: flex;
-    height: 40vh;
+    min-height: 55vh;
 }
-
 
 .parteSinistra {
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    width: 50vw;
+    width: 50%;
+    padding: 40px 24px;
+}
+
+.contenutoSinistra {
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.testoBenvenuto {
+    color: var(--main-blue);
+    font-size: 4.5rem;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.contenutoSinistra h3 {
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.sottotitolo {
+    max-width: 420px;
+    font-weight: 600;
+}
+
+.cta {
+    background: var(--main-blue-light);
+    color: var(--main-white);
+    border: none;
+    padding: 14px 30px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(26, 115, 201, 0.4);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(26, 115, 201, 0.5);
+    color: var(--main-white);
+}
+
+.freccia {
+    font-size: 1rem;
 }
 
 .parteDestra {
     background-color: var(--main-blue);
-    width: 50vw;
+    width: 50%;
 }
 
-/* su schermi piccoli le due parti vanno una sotto l'altra */
+/*.parteDestra img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}*/
+
+/* ---------- Intro ---------- */
+.intro {
+    color: var(--text-color);
+    text-align: center;
+    padding: 64px 24px 48px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.intro-title {
+    font-size: 2.6rem;
+    font-weight: 900;
+    margin-bottom: 24px;
+}
+
+.intro-strong {
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    font-size: 1.05rem;
+    font-weight: 500;
+    max-width: 720px;
+    margin: 0 auto 16px;
+}
+
+.badges {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 32px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    border: 2px solid var(--main-blue-light);
+    background: var(--main-white);
+    color: var(--main-blue);
+    border-radius: 999px;
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background-color: var(--main-blue);
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 32px;
+    margin-top: auto;
+}
+
+.footer-copy {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-links a {
+    color: var(--main-white);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Mobile ---------- */
 @media (max-width: 768px) {
-    .corpo {
-        flex-direction: column;
+    .navbar-brand h1 {
+        font-size: 2rem;
     }
 
-    .parteSinistra,
-    .parteDestra {
+    .nav-links {
+        display: none;
+    }
+
+    .corpo {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .parteSinistra {
         width: 100%;
-        flex: 1;
+    }
+
+    .testoBenvenuto {
+        font-size: 3rem;
+    }
+
+    .parteDestra {
+        display: none;
+    }
+
+    .badges {
+        gap: 16px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 6px;
+        padding: 10px 16px;
     }
 }
