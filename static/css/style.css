@@ -1,0 +1,54 @@
+:root {
+    --main-blue: #0066CC;
+    --main-white: #F5F5F5;
+}
+
+body {
+    background-color: var(--main-white);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    
+    background-color: var(--main-blue);
+    min-height: 10vh;
+}
+
+.navbar-brand {
+    color: white;
+}
+
+.corpo {
+    display: flex;
+    height: 40vh;
+}
+
+
+.parteSinistra {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 50vw;
+}
+
+.parteDestra {
+    background-color: var(--main-blue);
+    width: 50vw;
+}
+
+/* su schermi piccoli le due parti vanno una sotto l'altra */
+@media (max-width: 768px) {
+    .corpo {
+        flex-direction: column;
+    }
+
+    .parteSinistra,
+    .parteDestra {
+        width: 100%;
+        flex: 1;
+    }
+}

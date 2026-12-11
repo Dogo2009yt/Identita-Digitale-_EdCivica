@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlagID - Quiz</title>
+    <link rel="stylesheet" href="../static/css/quiz.css">
+</head>
+
+<body>
+
+    <div id="intro">
+        <p>Pantaleo De Santis ha 76 anni e vive a Venzone (UD) un piccolo paese del Friuli Venezia Giulia. È un uomo
+            tranquillo, abituato alle vecchie abitudini: preferisce il giornale al telefono, le telefonate alle
+            videochiamate e gli uffici alle applicazioni.
+            Per tutta la vita ha utilizzato documenti cartacei, firmato moduli con la penna e conservato le proprie
+            fotografie in vecchi album.
+            Un giorno, però, sua nipote Giulia decide di regalargli un computer portatile.
+            «Nonno, ormai puoi fare quasi tutto da Internet! Puoi richiedere documenti, comunicare con gli amici e
+            persino pagare alcune bollette senza uscire di casa!»
+            Pantaleo guarda il computer con aria sospettosa.
+            «Tutto questo con quella scatola? E io che pensavo servisse soltanto per guardare le previsioni del tempo!»
+            Giulia gli spiega che il mondo digitale può essere molto utile, ma che bisogna imparare a utilizzarlo con
+            attenzione.
+            Pantaleo decide così di mettersi alla prova.
+            Quello che non sa è che lo aspettano sei avventure digitali. E avrà bisogno del tuo aiuto per superarle!
+        </p>
+          <button id="inizia">Inizia</button>
+    </div>
+
+    <div id="quiz" hidden>
+        <h1 id="titolo"></h1>
+        <h3 id="argomento"></h3>
+        <p id="testo"></p>
+        <h4 id="domanda"></h4>
+        <form id="modulo">
+            <input id="risposta" autocomplete="off" placeholder="Scrivi cosa fai">
+            <button>Invia</button>
+        </form>
+        <p id="errore"></p>
+    </div>
+
+    <script src="../static/js/scene.js"></script>
+    <script src="../static/js/quiz.js"></script>
+
+</body>
+
+</html>
