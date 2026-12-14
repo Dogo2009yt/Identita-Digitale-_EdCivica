@@ -28,7 +28,7 @@
 
 
     <div class="corpo">
-        <div id="intro">
+        <div id="intro" class="testoInizioFine">
             <h1>INTRODUZIONE</h1>
             <div class="testo">
                 <img src="../static/img/pantaleoEGiulia.png" alt="foto di pantaleo e giulia" id="foto">
@@ -69,12 +69,14 @@
             <p id="testo"></p>
             <h4 id="domanda"></h4>
             <form id="modulo">
-                <input id="risposta" autocomplete="off" placeholder="Scrivi cosa fai">
-                <button>Invia</button>
+                <p id="descrizioneIndizio" hidden></p>
+                <p id="errore"></p>
+                <div class="risposta">
+                    <input id="risposta" autocomplete="off" placeholder="Scrivi cosa fai">
+                    <button>Invia</button>
+                    <button id="indizio">💡 Indizio (-30 punti)</button>
+                </div>
             </form>
-            <p id="descrizioneIndizio" hidden></p>
-            <button id="indizio">💡 Indizio (-30 punti)</button>
-            <p id="errore"></p>
         </div>
 
         <div class="etichetta">
@@ -85,7 +87,29 @@
             aria-valuenow="0">
             <div id="riempimento"></div>
         </div>
+
+        <div id="epilogo" class="testoInizioFine" hidden>
+            <h1>EPILOGO – Un nuovo Pantaleo</h1>
+            <div class="testo">
+                <p>Dopo aver superato tutte e sei le prove, Pantaleo si sente finalmente a suo agio nel mondo digitale.
+                    Ha imparato a utilizzare SPID e CIE, a riconoscere i profili falsi, a proteggere i propri dati
+                    personali e a prestare attenzione ai messaggi sospetti.
+                    Ha capito che Internet è uno strumento straordinario, ma che ogni opportunità porta con sé anche
+                    delle responsabilità.
+                    Giulia lo guarda soddisfatta:
+                    «Allora nonno, cosa ne pensi della tecnologia adesso?»
+                    Pantaleo chiude il computer, si sistema gli occhiali e risponde:
+                    «Devo ammetterlo, questa Internet non è poi così male! Però una cosa l'ho capita: nel mondo digitale
+                    bisogna sapere dove si mette il naso, proprio come nella vita reale!»
+                    E prima di andare a dormire aggiunge:
+                    «Domani mi insegni a fare una videochiamata? Vorrei salutare tuo cugino!»
+                    Complimenti! Hai aiutato Pantaleo De Santis a diventare un cittadino digitale più consapevole.
+                </p>
+            </div>
+        </div>
     </div>
+
+
 
 
 

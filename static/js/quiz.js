@@ -60,6 +60,10 @@ function aggiornaPunteggio(){
 
 //--- AGGIORNAMENTO DOM PER IL CAPITOLO NUOVO ---
 function caricaCapitolo(){
+  if (attuale == 6){
+    document.getElementById("quiz").hidden = true;
+    document.getElementById("epilogo").hidden = false;
+  }
   aggiornaBarra(attuale, 6);
   titolo.textContent = scene[attuale].titolo;
   argomento.textContent = scene[attuale].argomento;

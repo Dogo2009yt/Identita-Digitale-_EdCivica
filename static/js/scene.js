@@ -127,7 +127,7 @@ const scene = [
         soluzione: "autenticazione a due fattori"
     },
     {
-        titolo: "Epilogo – Un nuovo Pantaleo",
+        titolo: "",
         argomento: "",
         testo: `Dopo aver superato tutte e sei le prove, Pantaleo si sente finalmente a suo agio nel mondo digitale.
             Ha imparato a utilizzare SPID e CIE, a riconoscere i profili falsi, a proteggere i propri dati personali e a prestare attenzione ai messaggi sospetti.

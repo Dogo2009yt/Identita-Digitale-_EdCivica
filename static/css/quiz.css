@@ -65,7 +65,7 @@ body{
 }
 
 /* ---------- Introduzione ---------- */
-#intro{
+.testoInizioFine{
     height: 70vh;
     width: 40vw;
     background-color: var(--main-blue);
@@ -78,11 +78,11 @@ body{
     color: var(--main-white);
 }
 
-#intro p{
+.testoInizioFine p{
     margin: 0;
 }
 
-#intro .testo{
+.testoInizioFine .testo{
     margin-top: 3vh;
     margin-bottom: 3vh;
     display: block;
@@ -92,7 +92,7 @@ body{
     text-align: left;
 }
 
-#intro button{
+.testoInizioFine button{
     background: var(--main-white);
     color: var(--main-blue);
     border: none;
@@ -130,6 +130,8 @@ body{
     background: #ddd;
     border-radius: 10px;
     overflow: hidden;
+    position: fixed;
+    bottom: 3vh;
 }
 
 #riempimento {
@@ -145,16 +147,74 @@ body{
     justify-content: space-between;
     width: 40vw;
     margin-bottom: 6px;
+    position: fixed;
+    bottom: 5vh;
 }
 
 .parteSopra{
     display: flex;
     justify-content: space-between;
     color: var(--main-blue);
-    font-weight: bold;
+    font-weight: bolder;
+    font-size: 2rem;
+    margin: 0;
+}
+
+#punteggio{
+    padding: 2vh;
+    background-color: var(--main-blue);
+    color: var(--main-white);
+    border-radius: 20px;
+    font-size: 1.5rem; 
 }
 
 #argomento{
     color: var(--main-blue);
+    margin-bottom: 3vh;
 }
 
+#quiz{
+    width: 90%;
+    height: 90%;
+}
+
+#testo{
+    margin-top: 7vh;
+    margin-bottom: 7vh;
+    font-size: 1.2rem;
+}
+
+#domanda{
+    text-align: center;
+    font-weight: bolder;
+}
+
+.risposta{
+    margin-top: 1.5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+}
+
+input{
+    width: 30%;
+    height: 4vh;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid var(--main-blue);
+    color: var(--main-blue);
+}
+
+#modulo button{
+    padding: 20px;
+    border-radius: 20px;
+    background-color: var(--main-blue);
+    color: var(--main-white);
+    border: none;
+    font-weight: bold;
+}
+#modulo{
+    text-align: center;
+    color: var(--main-blue-light);
+}
