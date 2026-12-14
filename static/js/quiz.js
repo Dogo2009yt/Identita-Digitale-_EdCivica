@@ -28,7 +28,7 @@ document.getElementById("modulo").onsubmit = (evento) => {
     caricaCapitolo();
   } else {
     errore.textContent = "Sbagliato, riprova.";
-    if (sbagli < 4) sbagli++; //Da 4 sbagli in su assegna 0 punti
+    if (sbagli < 5) sbagli++; //Da 4 sbagli in su assegna 0 punti
   }
 };
 
@@ -60,6 +60,7 @@ function aggiornaPunteggio(){
 
 //--- AGGIORNAMENTO DOM PER IL CAPITOLO NUOVO ---
 function caricaCapitolo(){
+  aggiornaBarra(attuale, 6);
   titolo.textContent = scene[attuale].titolo;
   argomento.textContent = scene[attuale].argomento;
   testo.textContent = scene[attuale].testo;
@@ -69,4 +70,10 @@ function caricaCapitolo(){
   document.getElementById("descrizioneIndizio").hidden = true;
   indizio.textContent = "💡 Indizio (-30 punti)";
   indizio.disabled = false;
+}
+
+function aggiornaBarra(completate, totale = scene.length) {
+  document.querySelector('#riempimento').style.width = `${completate / totale * 100}%`;
+  document.querySelector('.barra').setAttribute('aria-valuenow', completate);
+  document.querySelector('#completate').textContent = completate;
 }

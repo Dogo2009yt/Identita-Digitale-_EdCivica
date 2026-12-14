@@ -6,45 +6,94 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FlagID - Quiz</title>
     <link rel="stylesheet" href="../static/css/quiz.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 </head>
 
 <body>
-    <div id="intro">
-        <p>Pantaleo De Santis ha 76 anni e vive a Venzone (UD) un piccolo paese del Friuli Venezia Giulia. È un uomo
-            tranquillo, abituato alle vecchie abitudini: preferisce il giornale al telefono, le telefonate alle
-            videochiamate e gli uffici alle applicazioni.
-            Per tutta la vita ha utilizzato documenti cartacei, firmato moduli con la penna e conservato le proprie
-            fotografie in vecchi album.
-            Un giorno, però, sua nipote Giulia decide di regalargli un computer portatile.
-            «Nonno, ormai puoi fare quasi tutto da Internet! Puoi richiedere documenti, comunicare con gli amici e
-            persino pagare alcune bollette senza uscire di casa!»
-            Pantaleo guarda il computer con aria sospettosa.
-            «Tutto questo con quella scatola? E io che pensavo servisse soltanto per guardare le previsioni del tempo!»
-            Giulia gli spiega che il mondo digitale può essere molto utile, ma che bisogna imparare a utilizzarlo con
-            attenzione.
-            Pantaleo decide così di mettersi alla prova.
-            Quello che non sa è che lo aspettano sei avventure digitali. E avrà bisogno del tuo aiuto per superarle!
-        </p>
-          <button id="inizia">Inizia</button>
+    <nav class="navbar sticky-top fg-2">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../static/img/logo.svg" alt="Logo">
+                <h1>FlagID</h1>
+            </a>
+            <div class="nav-links">
+                <a href="#" class="nav-link-custom">About</a>
+                <a href="#" class="nav-link-custom">Chi siamo</a>
+                <a href="https://github.com/Dogo2009yt/Identita-Digitale-_EdCivica" target="_blank"
+                    class="nav-link-custom">Github</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="corpo">
+        <div id="intro">
+            <h1>INTRODUZIONE</h1>
+            <div class="testo">
+                <img src="../static/img/pantaleoEGiulia.png" alt="foto di pantaleo e giulia" id="foto">
+                <p>Pantaleo De Santis ha 76 anni e vive a Venzone (UD) un piccolo paese del Friuli Venezia Giulia. È un
+                    uomo
+                    tranquillo, abituato alle vecchie abitudini: preferisce il giornale al telefono, le telefonate alle
+                    videochiamate e gli uffici alle applicazioni.
+                    Per tutta la vita ha utilizzato documenti cartacei, firmato moduli con la penna e conservato le
+                    proprie
+                    fotografie in vecchi album.
+                    Un giorno, però, sua nipote Giulia decide di regalargli un computer portatile.
+                    «Nonno, ormai puoi fare quasi tutto da Internet! Puoi richiedere documenti, comunicare con gli amici
+                    e
+                    persino pagare alcune bollette senza uscire di casa!»
+                    Pantaleo guarda il computer con aria sospettosa.
+                    «Tutto questo con quella scatola? E io che pensavo servisse soltanto per guardare le previsioni del
+                    tempo!»
+                    Giulia gli spiega che il mondo digitale può essere molto utile, ma che bisogna imparare a
+                    utilizzarlo
+                    con
+                    attenzione.
+                    Pantaleo decide così di mettersi alla prova.
+                    Quello che non sa è che lo aspettano sei avventure digitali. E avrà bisogno del tuo aiuto per
+                    superarle!
+                </p>
+            </div>
+            <button id="inizia">Avanti <span class="freccia">→</button>
+        </div>
+
+
+
+        <div id="quiz" hidden>
+            <div class="parteSopra">
+                <h1 id="titolo"></h1>
+                <div id="punteggio">0 Punti</div>
+            </div>
+            <h3 id="argomento"></h3>
+            <p id="testo"></p>
+            <h4 id="domanda"></h4>
+            <form id="modulo">
+                <input id="risposta" autocomplete="off" placeholder="Scrivi cosa fai">
+                <button>Invia</button>
+            </form>
+            <p id="descrizioneIndizio" hidden></p>
+            <button id="indizio">💡 Indizio (-30 punti)</button>
+            <p id="errore"></p>
+        </div>
+
+        <div class="etichetta">
+            <span>Progresso</span>
+            <span><span id="completate">0</span>/6 completate</span>
+        </div>
+        <div class="barra" role="progressbar" aria-label="Avanzamento quiz" aria-valuemin="0" aria-valuemax="6"
+            aria-valuenow="0">
+            <div id="riempimento"></div>
+        </div>
     </div>
 
-    <div id="quiz" hidden>
-        <div id="punteggio">0 Punti</div>
-        <h1 id="titolo"></h1>
-        <h3 id="argomento"></h3>
-        <p id="testo"></p>
-        <h4 id="domanda"></h4>
-        <form id="modulo">
-            <input id="risposta" autocomplete="off" placeholder="Scrivi cosa fai">
-            <button>Invia</button>
-        </form>
-        <p id="descrizioneIndizio" hidden></p>  
-        <button id="indizio">💡 Indizio (-30 punti)</button>
-        <p id="errore"></p>
-    </div>
+
 
     <script src="../static/js/scene.js"></script>
     <script src="../static/js/quiz.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
 
 </body>
 
