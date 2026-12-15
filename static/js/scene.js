@@ -1,143 +1,147 @@
+
 const scene = [
     {
         titolo: "Capitolo 1 – Il documento misterioso",
         argomento: "Argomento: SPID e CIE",
-        testo: `È lunedì mattina e Pantaleo deve scaricare un certificato anagrafico per una pratica importante.
-            Prende il telefono, apre il sito del Comune e cerca il pulsante per richiedere il documento.
-            Dopo pochi secondi compare una schermata:
-            «Per continuare, effettua l'accesso tramite SPID o CIE.»
-            Pantaleo si sistema gli occhiali e borbotta:
-            «SPID? CIE? Ma io volevo soltanto un certificato! Ai miei tempi bastava andare allo sportello!»
-            Chiama immediatamente Giulia.
-            «Nonno, sono due strumenti che permettono di dimostrare la tua identità online. Lo SPID utilizza delle credenziali personali, mentre la CIE è la tua Carta d'Identità Elettronica. Ti permettono di accedere ai servizi digitali della Pubblica Amministrazione.»
-            Pantaleo prende il portafoglio, tira fuori la carta d'identità e la osserva attentamente.
-            «Quindi questa tessera può farmi entrare anche nei servizi online? Interessante!»
-            Giulia gli spiega che, per utilizzare questi strumenti, il sistema deve prima verificare che la persona che sta effettuando l'accesso sia davvero quella dichiarata.
-            Pantaleo si gira verso lo schermo:`,
-        domanda: "«Ho capito quasi tutto, ma c'è una cosa che mi sfugge... Come si chiama il procedimento con cui un sistema verifica chi sono veramente?»",
-        indizio: "è il processo che permette a un sistema di verificare l'identità di una persona prima di concederle l'accesso.",
+        testo: `È lunedì mattina e Pantaleo De Santis deve scaricare un certificato anagrafico per una pratica importante. Apre il sito del Comune e cerca il pulsante per richiedere il documento. Compare una schermata: «Per continuare, effettua l'accesso tramite SPID o CIE».
+            «SPID? CIE? Ma io volevo soltanto un certificato! Ai miei tempi bastava andare allo sportello!» borbotta Pantaleo.
+            Chiama sua nipote Giulia. «SPID e CIE permettono di dimostrare la tua identità online e accedere a molti servizi pubblici. Puoi richiedere certificati, consultare documenti e usare alcuni servizi sanitari senza raggiungere uno sportello. Sono comodi e fanno risparmiare tempo» spiega lei.
+            «Allora sono proprio utili!»
+            «Sì, ma ci sono anche dei limiti. Serve un dispositivo e una connessione Internet; bisogna saper gestire credenziali, codici e procedure di accesso. Chi ha poca dimestichezza con la tecnologia o non dispone degli strumenti necessari può incontrare difficoltà. Inoltre, le credenziali devono essere custodite con attenzione».
+            Pantaleo prende la carta d'identità e la osserva. «Quindi questa tessera può farmi entrare anche nei servizi online?»
+            Giulia gli spiega che, sia con SPID sia con CIE, il servizio deve controllare che la persona che sta effettuando l'accesso sia davvero quella dichiarata. Pantaleo guarda lo schermo e domanda:`,
+        domanda: "«Come si chiama il procedimento con cui un sistema verifica che io sia davvero la persona che dichiaro di essere?»",
+        indizio: "È il processo che permette a un sistema di verificare l'identità di una persona prima di concederle l'accesso.",
         soluzione: "autenticazione"
     },
     {
         titolo: "Capitolo 2 – Il profilo misterioso",
         argomento: "Argomento: Identità digitale e social network",
-        testo: `Dopo essere riuscito a scaricare il certificato, Pantaleo si sente molto soddisfatto.
-            «Se sono riuscito a fare questo, posso fare qualsiasi cosa!»
-            Giulia decide allora di mostrargli il mondo dei social network.
-            Gli crea un profilo e gli insegna a pubblicare una fotografia del suo orto.
-            Nel giro di poche ore Pantaleo riceve diversi commenti e richieste di amicizia.
-            Ma qualcosa non torna.
-            Tra le richieste compare un profilo con la sua stessa fotografia e il suo stesso nome.
-            «Giulia! Qualcuno mi ha rubato la faccia! Guarda, c'è un altro Pantaleo De Santis!»
-            La nipote controlla il profilo e si accorge che è un account falso.
-            Gli spiega che su Internet le persone possono utilizzare nomi reali, pseudonimi o persino fotografie di altri utenti. Per questo motivo non sempre è facile capire chi si nasconde dietro uno schermo.
-            Pantaleo riflette:
-            «Quindi quello che mostro online, il mio nome, le mie fotografie e quello che scrivo, contribuisce a rappresentare chi sono nel mondo digitale?»
-            «Esattamente, nonno!»
-            Giulia gli spiega che tutte queste informazioni contribuiscono a costruire una rappresentazione della persona online.
-            Pantaleo decide di non accettare più richieste di amicizia sospette.
-            Prima di andare avanti, però, vuole capire una cosa:`,
-        domanda: "«Come si chiama l'insieme delle informazioni che rappresentano una persona su Internet?»",
-        indizio: "è ciò che rappresenta una persona, le sue caratteristiche e il suo modo di presentarsi, anche nel mondo online.",
+        testo: `Dopo aver scaricato il certificato, Pantaleo si sente soddisfatto. Giulia decide di mostrargli i social network e lo aiuta ad aprire un profilo. Gli insegna a pubblicare una fotografia del suo orto e a scrivere agli amici.
+            In pochi giorni Pantaleo ritrova alcuni conoscenti che non vedeva da tempo, riceve consigli sul giardinaggio e scopre un gruppo online dedicato alla coltivazione degli ortaggi. «Non pensavo che Internet potesse farmi ritrovare così tante persone!» esclama.
+            Giulia gli spiega che i social permettono di mantenere i contatti, condividere interessi, informarsi e partecipare a comunità anche quando si vive lontani. Però bisogna fare attenzione: non tutte le informazioni sono attendibili, si possono incontrare profili falsi e i contenuti pubblicati possono raggiungere un pubblico più ampio del previsto.
+            Poco dopo, tra le richieste di amicizia, Pantaleo nota un profilo con il suo stesso nome e la sua fotografia. «Giulia! Qualcuno mi ha rubato la faccia!» La nipote sospetta che sia falso.
+            «Online si può usare il proprio nome, uno pseudonimo o persino l'immagine di un'altra persona. Non sempre è facile sapere chi si nasconde dietro uno schermo» spiega.
+            Pantaleo riflette: «E se per iscriversi ai social fosse obbligatorio entrare con SPID o CIE? Forse sarebbe più difficile creare profili falsi, ma tutti dovrebbero identificarsi con i propri dati. Non rischieremmo di perdere una parte dell'anonimato?»
+            «Esatto. La verifica potrebbe aumentare la responsabilità degli utenti e rendere più difficile l'impersonificazione, ma solleverebbe questioni sulla privacy, sulla gestione dei dati e sulla libertà di usare uno pseudonimo. Bisogna valutare vantaggi e svantaggi» risponde Giulia.
+            Pantaleo capisce che nome, fotografie, interessi e contenuti contribuiscono a rappresentarlo online. Poi domanda:`,
+        domanda: "«Come si chiama l'insieme delle informazioni e delle caratteristiche che rappresentano una persona nel mondo online?»",
+        indizio: "È la rappresentazione di una persona su Internet, costruita attraverso dati, profili, fotografie, attività e contenuti condivisi.",
         soluzione: "identità digitale"
     },
     {
         titolo: "Capitolo 3 – Chi sta guardando Pantaleo?",
         argomento: "Argomento: Privacy e dati personali",
-        testo: `Qualche giorno dopo, Pantaleo comincia a notare qualcosa di strano.
-            Dopo aver cercato online un nuovo tagliaerba, inizia a vedere pubblicità di attrezzi da giardinaggio ovunque: sul telefono, sul computer e persino sui social.
-            «Giulia! Ma come fanno a sapere che sto cercando un tagliaerba? Mi stanno spiando?»
-            La nipote gli spiega che molti siti e applicazioni raccolgono informazioni sulle attività degli utenti.
-            Possono essere dati relativi agli interessi, alle preferenze, alla posizione geografica e alle abitudini di navigazione.
-            Queste informazioni vengono talvolta utilizzate per personalizzare i servizi e mostrare pubblicità mirate.
-            Pantaleo rimane perplesso.
-            «Quindi ogni volta che uso Internet lascio informazioni su di me? E chi decide cosa possono farne?»
-            Giulia gli parla della privacy e del GDPR, il regolamento europeo che stabilisce come devono essere trattati i dati personali e quali diritti hanno gli utenti.
-            Gli mostra anche come controllare le autorizzazioni delle applicazioni e le impostazioni del proprio account.
-            Pantaleo, finalmente rassicurato, dice:
-            «Allora non devo per forza raccontare tutto di me a Internet! Voglio essere io a decidere quali informazioni condividere.»
-            Però gli manca ancora il termine giusto.`,
-        domanda: "«Qual è la parola che indica il diritto di proteggere le proprie informazioni personali e controllarne la diffusione?»",
-        indizio: "è un principio fondamentale che permette di proteggere le informazioni personali e mantenere il controllo sulla loro diffusione.",
+        testo: `Qualche giorno dopo, Pantaleo cerca online un nuovo tagliaerba. Nei giorni successivi vede pubblicità di attrezzi da giardinaggio sul telefono e sul computer.
+            «Giulia! Come fanno a sapere che sto cercando un tagliaerba? Mi stanno spiando?»
+            La nipote spiega che molti siti e applicazioni raccolgono dati sulle attività degli utenti: interessi, preferenze, posizione e abitudini di navigazione. Alcuni dati servono a far funzionare i servizi o a renderli più comodi; altri possono essere usati per personalizzare i contenuti e mostrare pubblicità mirate.
+            «Quindi ci sono anche dei vantaggi?» domanda Pantaleo.
+            «Certo. La raccolta di alcuni dati può aiutare a ricevere suggerimenti pertinenti, ricordare le preferenze e migliorare i servizi. Il problema nasce quando non è chiaro quali dati vengano raccolti, perché, per quanto tempo e con chi vengano condivisi».
+            Giulia gli parla del GDPR, il regolamento europeo che stabilisce regole per il trattamento dei dati personali e riconosce agli utenti diritti come accedere ai propri dati e, in determinate condizioni, chiederne la cancellazione.
+            Gli mostra come controllare le autorizzazioni delle applicazioni, leggere le informative e modificare le impostazioni sulla privacy.
+            Pantaleo capisce che non deve rinunciare ai servizi online, ma deve sapere quali informazioni condivide e poter esercitare un controllo su di esse. «Voglio usare Internet senza consegnare più informazioni del necessario!»
+            Giulia gli chiede quale parola indica la tutela della sfera personale e il controllo sui propri dati.`,
+        domanda: "«Qual è il termine che indica il diritto di proteggere le proprie informazioni personali e controllare come vengono raccolte e utilizzate?»",
+        indizio: "È il diritto alla vita privata e alla protezione dei propri dati personali.",
         soluzione: "privacy"
     },
     {
-        titolo: "Capitolo 4 – La telefonata del direttore",
+        titolo: "Capitolo 4 – Il messaggio della banca",
         argomento: "Argomento: Furto di identità digitale",
-        testo: `È venerdì pomeriggio. Pantaleo sta preparando il pranzo quando riceve un SMS sul telefono.
-            Il messaggio sembra provenire dalla sua banca:
-            «Gentile cliente, abbiamo rilevato un problema sul suo conto. Per evitare il blocco, verifichi immediatamente i suoi dati attraverso il seguente collegamento.»
-            Pantaleo si preoccupa.
-            «Un problema sul conto? Ma io non ho fatto niente!»
-            Sta per aprire il collegamento quando riceve una telefonata da Giulia.
-            «Nonno, aspetta! Non cliccare! Potrebbe essere una truffa.»
-            Giulia gli spiega che esistono persone che creano messaggi e siti falsi fingendosi banche, aziende o servizi conosciuti, con l'obiettivo di ottenere password e informazioni personali.
-            Questa tecnica è molto diffusa e può essere utilizzata per rubare l'identità digitale delle vittime.
-            Pantaleo rilegge attentamente il messaggio e nota alcuni errori e un indirizzo Internet sospetto.
-            «Meno male che mi hai fermato! Ma come si chiama questa tecnica?»
-            Giulia gli dà un indizio:
-            «Il suo nome inglese richiama la pesca... ma invece dei pesci, i truffatori cercano di catturare le informazioni delle persone!»
-            Pantaleo esclama: «Ah! Quindi non è una normale email, è una specie di esca digitale!»`,
-        domanda: "Come si chiama questa tecnica di truffa?",
-        indizio: "è una tecnica di truffa online che utilizza messaggi o siti falsi per convincere le persone a consegnare dati riservati.",
+        testo: `È venerdì pomeriggio. Pantaleo sta preparando il pranzo quando riceve un SMS che sembra provenire dalla sua banca: «Gentile cliente, abbiamo rilevato un problema sul suo conto. Per evitare il blocco, verifichi immediatamente i suoi dati attraverso il collegamento indicato».
+            Pantaleo si preoccupa. «Un problema sul conto? Ma io non ho fatto niente!» Sta per aprire il collegamento, ma decide di telefonare a Giulia per chiedere consiglio.
+            «Non cliccare e non inserire dati» lo avverte lei. «Potrebbe essere un tentativo di truffa. Alcuni criminali inviano messaggi o creano pagine false che sembrano appartenere a banche, enti pubblici o aziende conosciute. Cercano di convincere le persone a comunicare password, codici e altre informazioni riservate».
+            Giulia gli spiega che, se queste informazioni vengono sottratte, qualcuno potrebbe tentare di accedere ai suoi account o fingersi lui. Le conseguenze possono comprendere accessi non autorizzati, truffe e danni alla reputazione.
+            Pantaleo rilegge il messaggio e nota che crea urgenza, contiene un collegamento insolito e non si rivolge a lui per nome.
+            «Come posso difendermi?» domanda.
+            «Non usare il collegamento ricevuto. Se hai un dubbio, contatta la banca attraverso l'app ufficiale o un numero che conosci già. Non comunicare password o codici tramite messaggi o telefonate inattese».
+            Pantaleo cancella il messaggio. «Ma questa truffa ha un nome preciso?»
+            Giulia gli dà un indizio: «Il nome inglese richiama la pesca: i truffatori lanciano un'esca digitale per catturare informazioni».`,
+        domanda: "«Come si chiama la tecnica che usa messaggi o siti falsi per convincere le persone a rivelare dati riservati?»",
+        indizio: "È una tecnica di truffa online che cerca di ottenere informazioni personali fingendosi un servizio affidabile. Il nome inglese richiama la pesca.",
         soluzione: "phishing"
     },
     {
         titolo: "Capitolo 5 – Una fotografia di troppo",
         argomento: "Argomento: Reputazione e impronta digitale",
-        testo: `Dopo aver evitato la truffa, Pantaleo decide di diventare un vero esperto di social network.
-            Comincia a pubblicare fotografie del suo orto, dei suoi viaggi e dei momenti trascorsi con la famiglia.
-            Un giorno, però, Giulia nota una vecchia fotografia pubblicata dal nonno.
-            È un'immagine di qualche anno prima, scattata durante una festa in famiglia. Pantaleo aveva scritto un commento poco gentile su un conoscente, senza pensarci troppo.
+        testo: `Dopo aver evitato la truffa, Pantaleo decide di usare i social anche per condividere fotografie del suo orto, dei viaggi e dei momenti trascorsi con la famiglia.
+            Un giorno Giulia nota una vecchia fotografia pubblicata dal nonno. Sotto l'immagine c'è un commento poco gentile che Pantaleo aveva scritto anni prima, senza pensarci troppo.
             «Nonno, lo sai che questa fotografia è ancora visibile?»
-            Pantaleo risponde:
-            «Ma l'avevo pubblicata anni fa! Pensavo fosse sparita!»
-            Giulia gli spiega che ciò che viene pubblicato su Internet può essere salvato, copiato o condiviso da altre persone. Anche quando eliminiamo un contenuto dal nostro profilo, non è detto che scompaia completamente dalla rete.
-            Ogni fotografia, commento, video o condivisione contribuisce a lasciare una traccia della nostra attività online.
-            Queste informazioni possono influenzare il modo in cui gli altri ci percepiscono, sia oggi sia in futuro.
-            Pantaleo diventa improvvisamente serio.
-            «Quindi quello che pubblico oggi potrebbe essere visto anche tra molti anni?»
-            «Esatto. Per questo bisogna pensare prima di pubblicare.»
-            Pantaleo guarda lo schermo e domanda:`,
-        domanda: "«Come si chiama il segno che lasciamo su Internet attraverso le nostre attività?»",
-        indizio: "è ciò che rimane dopo un'attività o un passaggio. Nel mondo digitale può essere lasciato da fotografie, commenti e contenuti pubblicati.",
-        soluzione: "traccia"
+            «Ma l'avevo pubblicata tanto tempo fa! Pensavo fosse sparita» risponde lui.
+            Giulia spiega che i contenuti online possono essere salvati, copiati o condivisi da altre persone. Anche quando si elimina un post dal proprio profilo, non è detto che tutte le copie scompaiano.
+            «Però non tutto quello che pubblico è negativo, vero?» chiede Pantaleo.
+            «Certo che no. Fotografie, progetti, passioni e commenti utili possono raccontare aspetti positivi di te. La presenza online può far conoscere i tuoi interessi e le tue competenze. È importante, però, pensare a ciò che si condivide, perché i contenuti possono influenzare la reputazione e restare accessibili a lungo».
+            Pantaleo decide di rivedere le impostazioni del profilo e di prestare più attenzione prima di pubblicare.
+            «Quindi ogni volta che navigo, commento o condivido qualcosa lascio una specie di segno?» domanda.
+            «Esatto. L'insieme delle tracce che lasciamo attraverso le nostre attività online ha un nome preciso».`,
+        domanda: "«Come si chiama l'insieme delle tracce che lasciamo su Internet attraverso post, fotografie, commenti e altre attività?»",
+        indizio: "È la traccia che ogni persona lascia nel mondo digitale attraverso le proprie attività online. Le due parole iniziano con 'impronta'.",
+        soluzione: "impronta digitale"
     },
     {
         titolo: "Capitolo 6 – L'ultimo ostacolo",
         argomento: "Argomento: Sicurezza dell'identità digitale",
-        testo: `È arrivato il momento dell'ultima prova.
-            Pantaleo ormai utilizza il computer con molta più sicurezza. Riesce ad accedere ai servizi online, comunicare con la famiglia e consultare i propri documenti.
-            Una sera, mentre prova ad accedere al suo account, il sistema gli suggerisce di attivare una nuova funzione di sicurezza.
-            «Attiva un ulteriore livello di protezione per il tuo account.»
-            «Ma non basta già la password? Devo inventarmene un'altra?»
-            Giulia gli spiega che una password, anche se molto complessa, potrebbe essere scoperta o rubata.
-            Per questo motivo esistono sistemi di protezione aggiuntivi.
-            Uno dei più importanti è il sistema 2FA, che richiede due diversi elementi per verificare l'identità dell'utente.
-            Ad esempio, oltre alla password, può essere richiesto un codice temporaneo generato da un'applicazione di autenticazione.
-            In questo modo, anche se qualcuno riuscisse a conoscere la password, non avrebbe automaticamente tutto ciò che serve per entrare nell'account.
-            Pantaleo annuisce soddisfatto.
-            «Questa sì che è una bella invenzione! Una porta con due serrature invece di una sola!»
-            Giulia gli chiede:
-            «Nonno, ricordi come si chiama questo sistema di protezione?»
-            Pantaleo si gratta la testa.
-            «So che servono due verifiche, ma il nome tecnico proprio non mi viene!»`,
-        domanda: "Come si chiama questo sistema di protezione?",
-        indizio: "è un sistema che richiede due diverse prove per verificare l'identità di un utente prima di consentire l'accesso.",
+        testo: `Pantaleo ormai utilizza il computer con molta più sicurezza. Riesce ad accedere ai servizi online, comunicare con la famiglia e consultare i propri documenti.
+            Una sera, mentre accede a uno dei suoi account, il sistema gli propone di attivare un ulteriore livello di protezione.
+            «Ma non basta già la password?» domanda.
+            Giulia gli spiega che una password può essere indovinata, riutilizzata su più siti o sottratta con una truffa. Per questo è importante sceglierne una lunga e diversa per ogni servizio, conservarla in modo sicuro e non comunicarla a nessuno.
+            «E c'è un altro accorgimento: puoi attivare la verifica in due passaggi. Oltre alla password, il servizio richiede una seconda prova, per esempio un codice temporaneo generato da un'applicazione o una conferma sul telefono».
+            Pantaleo osserva la schermata. «Quindi, anche se qualcuno scoprisse la mia password, potrebbe non riuscire a entrare senza il secondo passaggio?»
+            «Esatto. Non rende un account invulnerabile, ma aggiunge una protezione importante. È utile anche mantenere aggiornati i dispositivi, controllare le notifiche di accesso e fare attenzione ai messaggi sospetti».
+            Pantaleo annuisce: «Una porta con due serrature! Mi sembra una buona idea».
+            Giulia gli chiede come si chiama tecnicamente questo sistema di protezione.`,
+        domanda: "«Come si chiama il sistema che richiede due prove diverse per verificare l'identità dell'utente prima di consentire l'accesso?»",
+        indizio: "È un sistema di sicurezza indicato anche con la sigla 2FA: richiede due elementi di verifica.",
         soluzione: "autenticazione a due fattori"
-    },
-    {
-        titolo: "",
-        argomento: "",
-        testo: `Dopo aver superato tutte e sei le prove, Pantaleo si sente finalmente a suo agio nel mondo digitale.
-            Ha imparato a utilizzare SPID e CIE, a riconoscere i profili falsi, a proteggere i propri dati personali e a prestare attenzione ai messaggi sospetti.
-            Ha capito che Internet è uno strumento straordinario, ma che ogni opportunità porta con sé anche delle responsabilità.
-            Giulia lo guarda soddisfatta:
-            «Allora nonno, cosa ne pensi della tecnologia adesso?»
-            Pantaleo chiude il computer, si sistema gli occhiali e risponde:
-            «Devo ammetterlo, questa Internet non è poi così male! Però una cosa l'ho capita: nel mondo digitale bisogna sapere dove si mette il naso, proprio come nella vita reale!»
-            E prima di andare a dormire aggiunge:
-            «Domani mi insegni a fare una videochiamata? Vorrei salutare tuo cugino!»
-            Complimenti! Hai aiutato Pantaleo De Santis a diventare un cittadino digitale più consapevole.`
     }
 ];
+
+
+// EPILOGO – Un nuovo Pantaleo
+const epilogo = {
+    titolo: "Epilogo – Un nuovo Pantaleo",
+
+    testo: `Dopo aver superato tutte e sei le prove, Pantaleo si sente molto più sicuro nell'utilizzare la tecnologia. Ha capito che Internet offre tante possibilità: permette di accedere ai servizi pubblici, restare in contatto con le persone care, condividere passioni e trovare informazioni. Ha anche imparato che, per sfruttare questi vantaggi, è importante conoscere i rischi e adottare alcune precauzioni.
+        Giulia lo guarda soddisfatta: «Allora, nonno, cosa ti porti a casa da questa esperienza?»
+        Pantaleo sorride: «Che non bisogna avere paura della tecnologia, ma nemmeno usarla senza pensarci. Adesso so che devo proteggere i miei dati, controllare quello che pubblico e fermarmi quando qualcosa mi sembra sospetto».
+        «Esattamente» risponde Giulia. «La sicurezza digitale dipende anche dalle piccole abitudini che adottiamo ogni giorno».
+        Pantaleo prende un foglietto e decide di scrivere alcuni consigli da tenere vicino al computer. «Così non me li dimentico!»
+        E prima di chiudere il portatile aggiunge: «Domani mi insegni a fare una videochiamata? Vorrei salutare tuo cugino!»`,
+
+    consigli: [
+        {
+            titolo: "Proteggi le credenziali",
+            testo: "Non condividere password, PIN, codici SPID o codici temporanei. Usa password robuste e diverse per i vari servizi."
+        },
+        {
+            titolo: "Attiva una protezione aggiuntiva",
+            testo: "Quando disponibile, attiva l'autenticazione a due fattori (2FA) per aggiungere un secondo controllo all'accesso."
+        },
+        {
+            titolo: "Controlla prima di cliccare",
+            testo: "Diffida di messaggi urgenti o inattesi. Non aprire link sospetti e, in caso di dubbio, contatta la banca o l'ente attraverso i canali ufficiali."
+        },
+        {
+            titolo: "Condividi con attenzione",
+            testo: "Prima di pubblicare fotografie, commenti o informazioni personali, pensa a chi potrebbe vederli e a quanto a lungo potrebbero circolare."
+        },
+        {
+            titolo: "Verifica le impostazioni della privacy",
+            testo: "Controlla periodicamente le autorizzazioni delle app, le impostazioni dei social e quali dati vengono richiesti dai servizi."
+        },
+        {
+            titolo: "Controlla profili e informazioni",
+            testo: "Non fidarti automaticamente di un profilo solo perché usa una fotografia conosciuta. Verifica le fonti prima di credere o condividere un'informazione."
+        },
+        {
+            titolo: "Mantieni aggiornati i dispositivi",
+            testo: "Installa gli aggiornamenti del sistema e delle applicazioni: spesso includono correzioni importanti per la sicurezza."
+        },
+        {
+            titolo: "Chiedi aiuto se qualcosa non ti convince",
+            testo: "Se ricevi una richiesta insolita o temi che un account sia stato compromesso, fermati, non fornire altri dati e chiedi supporto attraverso canali affidabili."
+        }
+    ],
+
+    conclusione: "Complimenti! Hai aiutato Pantaleo De Santis a diventare un cittadino digitale più consapevole. Ricorda: la tecnologia è utile quando la utilizziamo con attenzione."
+};
