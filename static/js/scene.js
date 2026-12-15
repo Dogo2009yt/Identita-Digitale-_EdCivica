@@ -99,49 +99,40 @@ const scene = [
 
 // EPILOGO – Un nuovo Pantaleo
 const epilogo = {
-    titolo: "Epilogo – Un nuovo Pantaleo",
-
-    testo: `Dopo aver superato tutte e sei le prove, Pantaleo si sente molto più sicuro nell'utilizzare la tecnologia. Ha capito che Internet offre tante possibilità: permette di accedere ai servizi pubblici, restare in contatto con le persone care, condividere passioni e trovare informazioni. Ha anche imparato che, per sfruttare questi vantaggi, è importante conoscere i rischi e adottare alcune precauzioni.
-        Giulia lo guarda soddisfatta: «Allora, nonno, cosa ti porti a casa da questa esperienza?»
-        Pantaleo sorride: «Che non bisogna avere paura della tecnologia, ma nemmeno usarla senza pensarci. Adesso so che devo proteggere i miei dati, controllare quello che pubblico e fermarmi quando qualcosa mi sembra sospetto».
-        «Esattamente» risponde Giulia. «La sicurezza digitale dipende anche dalle piccole abitudini che adottiamo ogni giorno».
-        Pantaleo prende un foglietto e decide di scrivere alcuni consigli da tenere vicino al computer. «Così non me li dimentico!»
-        E prima di chiudere il portatile aggiunge: «Domani mi insegni a fare una videochiamata? Vorrei salutare tuo cugino!»`,
-
     consigli: [
         {
-            titolo: "Proteggi le credenziali",
+            titolo: "- Proteggi le credenziali",
             testo: "Non condividere password, PIN, codici SPID o codici temporanei. Usa password robuste e diverse per i vari servizi."
         },
         {
-            titolo: "Attiva una protezione aggiuntiva",
+            titolo: "- Attiva una protezione aggiuntiva",
             testo: "Quando disponibile, attiva l'autenticazione a due fattori (2FA) per aggiungere un secondo controllo all'accesso."
         },
         {
-            titolo: "Controlla prima di cliccare",
+            titolo: "- Controlla prima di cliccare",
             testo: "Diffida di messaggi urgenti o inattesi. Non aprire link sospetti e, in caso di dubbio, contatta la banca o l'ente attraverso i canali ufficiali."
         },
         {
-            titolo: "Condividi con attenzione",
+            titolo: "- Condividi con attenzione",
             testo: "Prima di pubblicare fotografie, commenti o informazioni personali, pensa a chi potrebbe vederli e a quanto a lungo potrebbero circolare."
         },
         {
-            titolo: "Verifica le impostazioni della privacy",
+            titolo: "- Verifica le impostazioni della privacy",
             testo: "Controlla periodicamente le autorizzazioni delle app, le impostazioni dei social e quali dati vengono richiesti dai servizi."
         },
         {
-            titolo: "Controlla profili e informazioni",
+            titolo: "- Controlla profili e informazioni",
             testo: "Non fidarti automaticamente di un profilo solo perché usa una fotografia conosciuta. Verifica le fonti prima di credere o condividere un'informazione."
         },
         {
-            titolo: "Mantieni aggiornati i dispositivi",
+            titolo: "- Mantieni aggiornati i dispositivi",
             testo: "Installa gli aggiornamenti del sistema e delle applicazioni: spesso includono correzioni importanti per la sicurezza."
         },
         {
-            titolo: "Chiedi aiuto se qualcosa non ti convince",
+            titolo: "- Chiedi aiuto se qualcosa non ti convince",
             testo: "Se ricevi una richiesta insolita o temi che un account sia stato compromesso, fermati, non fornire altri dati e chiedi supporto attraverso canali affidabili."
         }
     ],
 
-    conclusione: "Complimenti! Hai aiutato Pantaleo De Santis a diventare un cittadino digitale più consapevole. Ricorda: la tecnologia è utile quando la utilizziamo con attenzione."
+    conclusione: ""
 };

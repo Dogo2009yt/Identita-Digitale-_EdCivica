@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FlagID - Quiz</title>
     <link rel="stylesheet" href="../static/css/quiz.css">
+    <link rel="stylesheet" href="../static/css/style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="icon" href="../static/img/logo.svg">
@@ -19,8 +20,8 @@
                 <h1>FlagID</h1>
             </a>
             <div class="nav-links">
-                <a href="#" class="nav-link-custom">About</a>
-                <a href="#" class="nav-link-custom">Chi siamo</a>
+                <a href="about.html" class="nav-link-custom">About</a>
+                <a href="chisiamo.html" class="nav-link-custom">Chi siamo</a>
                 <a href="https://github.com/Dogo2009yt/Identita-Digitale-_EdCivica" target="_blank"
                     class="nav-link-custom">Github</a>
             </div>
@@ -75,7 +76,7 @@
                 <div class="risposta">
                     <input id="risposta" autocomplete="off" placeholder="Scrivi cosa fai">
                     <button>Invia</button>
-                    <button id="indizio">💡 Indizio (-30 punti)</button>
+                    <button id="indizio" type="button">💡 Indizio (-30 punti)</button>
                 </div>
             </form>
         </div>
@@ -91,22 +92,36 @@
 
         <div id="epilogo" class="testoInizioFine" hidden>
             <h1>EPILOGO – Un nuovo Pantaleo</h1>
-            <div class="testo">
-                <p>Dopo aver superato tutte e sei le prove, Pantaleo si sente finalmente a suo agio nel mondo digitale.
-                    Ha imparato a utilizzare SPID e CIE, a riconoscere i profili falsi, a proteggere i propri dati
-                    personali e a prestare attenzione ai messaggi sospetti.
-                    Ha capito che Internet è uno strumento straordinario, ma che ogni opportunità porta con sé anche
-                    delle responsabilità.
-                    Giulia lo guarda soddisfatta:
-                    «Allora nonno, cosa ne pensi della tecnologia adesso?»
-                    Pantaleo chiude il computer, si sistema gli occhiali e risponde:
-                    «Devo ammetterlo, questa Internet non è poi così male! Però una cosa l'ho capita: nel mondo digitale
-                    bisogna sapere dove si mette il naso, proprio come nella vita reale!»
-                    E prima di andare a dormire aggiunge:
-                    «Domani mi insegni a fare una videochiamata? Vorrei salutare tuo cugino!»
-                    Complimenti! Hai aiutato Pantaleo De Santis a diventare un cittadino digitale più consapevole.
+            <div class="testo" style="text-align: center;">
+                <p>Dopo aver superato tutte e sei le prove, Pantaleo si sente molto più sicuro nell'utilizzare la
+                    tecnologia. Ha capito che Internet offre tante possibilità: permette di accedere ai servizi
+                    pubblici, restare in contatto con le persone care, condividere passioni e trovare informazioni. Ha
+                    anche imparato che, per sfruttare questi vantaggi, è importante conoscere i rischi e adottare alcune
+                    precauzioni.
+                    Giulia lo guarda soddisfatta: «Allora, nonno, cosa ti porti a casa da questa esperienza?»
+                    Pantaleo sorride: «Che non bisogna avere paura della tecnologia, ma nemmeno usarla senza pensarci.
+                    Adesso so che devo proteggere i miei dati, controllare quello che pubblico e fermarmi quando
+                    qualcosa mi sembra sospetto».
+                    «Esattamente» risponde Giulia. «La sicurezza digitale dipende anche dalle piccole abitudini che
+                    adottiamo ogni giorno».
+                    Pantaleo prende un foglietto e decide di scrivere alcuni consigli da tenere vicino al computer.
+                    «Così non me li dimentico!»
+                    E prima di chiudere il portatile aggiunge: «Domani mi insegni a fare una videochiamata? Vorrei
+                    salutare tuo cugino!»<br>
+                    <strong>Complimenti! Hai aiutato Pantaleo De Santis a diventare un cittadino digitale più consapevole. Ricorda: la tecnologia è utile quando la utilizziamo con attenzione.</strong>
                 </p>
             </div>
+            <button id="vediConsigli">Vedi alcuni consigli</button>
+            <br>
+            <button onclick="window.location.href='../index.html'">Torna alla Home</button>
+
+        </div>
+        <div id="consigli" class="testoInizioFine" hidden>
+            <h1>EPILOGO – Un nuovo Pantaleo</h1>
+            <div class="testo">
+                <div id="checklist"></div>
+            </div>
+            <button onclick="window.location.href='../index.html'">Torna alla Home</button>
         </div>
     </div>
 

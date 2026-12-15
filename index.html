@@ -14,13 +14,13 @@
 <body>
     <nav class="navbar sticky-top fg-2">
         <div class="container-fluid">
-            <a class="navbar-brand" href="#">
+            <a class="navbar-brand" href="">
                 <img src="static/img/logo.svg" alt="Logo">
                 <h1>FlagID</h1>
             </a>
             <div class="nav-links">
-                <a href="/pages/about.html" class="nav-link-custom">About</a>
-                <a href="/pages/chisiamo.html" class="nav-link-custom">Chi siamo</a>
+                <a href="pages/about.html" class="nav-link-custom">About</a>
+                <a href="pages/chisiamo.html" class="nav-link-custom">Chi siamo</a>
                 <a href="https://github.com/Dogo2009yt/Identita-Digitale-_EdCivica" target="_blank" class="nav-link-custom">Github</a>
             </div>
         </div>
@@ -35,7 +35,7 @@
                 <h3><b>Scopri FlagID</b></h3>
                 <p class="sottotitolo"><i>Un viaggio alla scoperta dell'identità digitale e della sicurezza
                         online.</i></p>
-                <button class="cta" onclick="window.location.href='/pages/quiz.html'">
+                <button class="cta" onclick="window.location.href='pages/quiz.html'">
                     INIZIA IL VIAGGIO <span class="freccia">→</span>
                 </button>
             </div>
@@ -72,43 +72,7 @@
         integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
         crossorigin="anonymous"></script>
 
-    <script>
-        const phrases = [
-            "Benvenuto",
-            "Benvenuti",
-            "Benvenuta",
-            "Welcome",
-            "*********"
-        ];
-
-        const testoBenvenuto = document.getElementById("testoBenvenuto");
-        let phraseIndex = 0, charIndex = 0, deleting = false;
-
-        function type() {
-            const phrase = phrases[phraseIndex];
-            testoBenvenuto.textContent = phrase.slice(0, charIndex);
-
-            if (!deleting) {
-                if (charIndex < phrase.length) {
-                    charIndex++;
-                    setTimeout(type, 70);
-                } else {
-                    deleting = true;
-                    setTimeout(type, 2000); // pausa alla fine della frase
-                }
-            } else {
-                if (charIndex > 0) {
-                    charIndex--;
-                    setTimeout(type, 40);
-                } else {
-                    deleting = false;
-                    phraseIndex = (phraseIndex + 1) % phrases.length;
-                    setTimeout(type, 400);
-                }
-            }
-        }
-        type();
-    </script>
+    <script src="static/js/home.js"></script>
 </body>
 
 </html>

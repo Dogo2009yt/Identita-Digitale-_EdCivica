@@ -15,6 +15,7 @@ const input = document.getElementById("risposta");
 const errore = document.getElementById("errore");
 const indizio = document.getElementById("indizio");
 const campoPunteggio = document.getElementById("punteggio");
+const vediConsigli = document.getElementById("vediConsigli");
 
 //--- PRIMA ASSEGNAZIONE ---
 caricaCapitolo()
@@ -28,7 +29,7 @@ document.getElementById("modulo").onsubmit = (evento) => {
     caricaCapitolo();
   } else {
     errore.textContent = "Sbagliato, riprova.";
-    if (sbagli < 5) sbagli++; //Da 4 sbagli in su assegna 0 punti
+    if (sbagli < 4) sbagli++; //Da 4 sbagli in su assegna 0 punti
   }
 };
 
@@ -54,7 +55,8 @@ function aggiornaPunteggio(){
   if (richiesto){
     punteggio -= penalitaIndizio;
     richiesto = false;
-  } 
+  }
+  if (punteggio < 0) punteggio = 0;
   campoPunteggio.textContent = punteggio + " Punti";
 }
 
@@ -63,6 +65,7 @@ function caricaCapitolo(){
   if (attuale == 6){
     document.getElementById("quiz").hidden = true;
     document.getElementById("epilogo").hidden = false;
+    creaChecklist();
   }
   aggiornaBarra(attuale, 6);
   titolo.textContent = scene[attuale].titolo;
@@ -80,4 +83,18 @@ function aggiornaBarra(completate, totale = scene.length) {
   document.querySelector('#riempimento').style.width = `${completate / totale * 100}%`;
   document.querySelector('.barra').setAttribute('aria-valuenow', completate);
   document.querySelector('#completate').textContent = completate;
+}
+
+vediConsigli.onclick = () =>{
+  creaChecklist();
+  document.getElementById("epilogo").hidden = true;
+  document.getElementById("consigli").hidden = false;
+}
+
+function creaChecklist() {
+  document.getElementById("checklist").innerHTML = epilogo.consigli.map(c => `
+    <label>
+      <strong>${c.titolo}</strong> ${c.testo}
+    </label>
+  `).join("");
 }

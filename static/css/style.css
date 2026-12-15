@@ -30,7 +30,7 @@ body {
     display: flex;
     align-items: center;
     gap: 16px;
-    color: white !important;
+    color: white;
 }
 
 .navbar-brand img {

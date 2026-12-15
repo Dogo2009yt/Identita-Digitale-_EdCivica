@@ -10,60 +10,6 @@ body{
     #testo { white-space: pre-line; }
 }
 
-/* ---------- Navbar ---------- */
-.navbar {
-    background-color: var(--main-blue);
-    min-height: 10vh;
-}
-
-.navbar .container-fluid {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.navbar-brand {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    color: white !important;
-}
-
-.navbar-brand img {
-    background-color: var(--background-transparent);
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    object-fit: cover;
-}
-
-.navbar-brand h1 {
-    font-size: 3rem;
-    font-weight: 900;
-    margin: 0;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
-
-.nav-link-custom {
-    color: var(--main-white);
-    text-decoration: none;
-    font-size: 1.3rem;
-}
-
-.nav-link-custom:hover {
-    text-decoration: underline;
-}
-
-.nav-sep {
-    color: var(--main-white);
-    font-size: 1.3rem;
-}
-
 /* ---------- Introduzione ---------- */
 .testoInizioFine{
     height: 70vh;
@@ -76,6 +22,7 @@ body{
     align-items: center;
     justify-content: center;
     color: var(--main-white);
+    overflow-y: visible;
 }
 
 .testoInizioFine p{
@@ -218,3 +165,5 @@ input{
     text-align: center;
     color: var(--main-blue-light);
 }
+
+#checklist label { display: block; font-size: 1.1rem; text-align: start; margin: 0.2rem;}
