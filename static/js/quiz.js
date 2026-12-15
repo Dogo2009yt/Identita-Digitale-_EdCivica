@@ -1,10 +1,10 @@
 //--- VARIABILI UTENTE ---
 let attuale = 0;
 let punteggio = 0;
-let sbagli = 0; //Numero di sbagli per capitolo
-const punteggi = [100, 75, 50, 25, 0]; //punteggi in base agli sbagli 
-const penalitaIndizio = 30; //Punti da scalare se l'utente chiede l'indizio
-let richiesto = false; //Indica se è stato richiesto l'indizio
+let sbagli = 0;
+const punteggi = [100, 75, 50, 25, 0];
+const penalitaIndizio = 30;
+let richiesto = false;
 
 //--- ELEMENTI PAGINA ---
 const titolo = document.getElementById("titolo");
@@ -24,12 +24,13 @@ caricaCapitolo()
 document.getElementById("modulo").onsubmit = (evento) => {
   evento.preventDefault();
   if (input.value.trim().toLowerCase() === scene[attuale].soluzione) {
+    mostraPopupBrillante(sbagli);
     attuale++;
     aggiornaPunteggio();
     caricaCapitolo();
   } else {
     errore.textContent = "Sbagliato, riprova.";
-    if (sbagli < 4) sbagli++; //Da 4 sbagli in su assegna 0 punti
+    if (sbagli < 4) sbagli++;
   }
 };
 
@@ -97,4 +98,34 @@ function creaChecklist() {
       <strong>${c.titolo}</strong> ${c.testo}
     </label>
   `).join("");
+}
+
+//--- POPUP BRILLANTE/GREAT/OK/BAD/BLUNDER ---
+function mostraPopupBrillante(sbagli) {
+  const tipi = ['brilliant', 'great', 'ok', 'bad', 'blunder'];
+  const tipo = tipi[Math.min(sbagli, 4)];
+  
+  const overlay = document.createElement('div');
+  overlay.className = 'brilliant-overlay';
+  
+  const popup = document.createElement('div');
+  popup.className = 'brilliant-popup';
+  
+  const img = document.createElement('img');
+  img.src = `../static/img/${tipo}.png`;
+  img.alt = tipo;
+  
+  const testoPopup = document.createElement('div');
+  testoPopup.className = 'brilliant-testo';
+  testoPopup.textContent = tipo.toUpperCase() +"(" + punteggi[sbagli] + " punti)";
+  
+  popup.appendChild(img);
+  popup.appendChild(testoPopup);
+  overlay.appendChild(popup);
+  document.body.appendChild(overlay);
+  
+  setTimeout(() => {
+    overlay.classList.add('brilliant-fade-out');
+    setTimeout(() => overlay.remove(), 300);
+  }, 1500);
 }

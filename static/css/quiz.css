@@ -4,16 +4,19 @@
     --main-white: #F5F5F5;
     --background-transparent: #f5f5f520;
     --text-color: #020202;
+    --larghezza-box: 40vw;
 }
 
 body{
     #testo { white-space: pre-line; }
 }
 
+[hidden] { display: none; }
+
 /* ---------- Introduzione ---------- */
 .testoInizioFine{
     height: 70vh;
-    width: 40vw;
+    width: var(--larghezza-box);
     background-color: var(--main-blue);
     border-radius: 3vh;
     text-align: center;
@@ -43,8 +46,10 @@ body{
     background: var(--main-white);
     color: var(--main-blue);
     border: none;
-    width: 20vw;
-    height: 7vh;
+    width: max(20vw, 200px);
+    min-height: max(7vh, 48px);
+    padding: 0.4rem 1rem;
+    margin-top: 0.5rem;
     border-radius: 10px;
     font-size: 1.5rem;
     font-weight: bold;
@@ -61,9 +66,10 @@ body{
     margin: 0 16px 8px 0;
 }
 
-.corpo{
-    width: 100vw;
-    height: 80vh;
+body .corpo{
+    width: 100%;
+    min-height: 80vh;
+    padding: 16px 0;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -72,13 +78,12 @@ body{
 
 /* ---------- Quiz ---------- */
 .barra {
-    width: 40vw;
+    width: var(--larghezza-box);
     height: 16px;
     background: #ddd;
     border-radius: 10px;
     overflow: hidden;
-    position: fixed;
-    bottom: 3vh;
+    margin-bottom: 20px;
 }
 
 #riempimento {
@@ -89,13 +94,10 @@ body{
 }
 
 .etichetta {
-    margin-top: 3vh;
+    margin: 16px 0 6px;
     display: flex;
     justify-content: space-between;
-    width: 40vw;
-    margin-bottom: 6px;
-    position: fixed;
-    bottom: 5vh;
+    width: var(--larghezza-box);
 }
 
 .parteSopra{
@@ -122,7 +124,6 @@ body{
 
 #quiz{
     width: 90%;
-    height: 90%;
 }
 
 #testo{
@@ -144,9 +145,10 @@ body{
     gap:30px;
 }
 
-input{
+#risposta{
     width: 30%;
     height: 4vh;
+    min-height: 40px;
     text-align: center;
     border-radius: 10px;
     border: 1px solid var(--main-blue);
@@ -167,3 +169,147 @@ input{
 }
 
 #checklist label { display: block; font-size: 1.1rem; text-align: start; margin: 0.2rem;}
+
+/* ---------- Popup Brilliant/Great/Ok/Bad/Blunder ---------- */
+.brilliant-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: brilliantFadeIn 0.3s ease;
+}
+
+.brilliant-popup {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 50px rgba(0,0,0,0.5);
+    animation: brilliantScaleUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    max-width: 400px;
+    width: 90%;
+}
+
+.brilliant-popup img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.brilliant-testo {
+    margin-top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--main-blue);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+@keyframes brilliantFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes brilliantScaleUp {
+    from { 
+        transform: scale(0.5); 
+        opacity: 0; 
+    }
+    to { 
+        transform: scale(1); 
+        opacity: 1; 
+    }
+}
+
+.brilliant-fade-out {
+    animation: brilliantFadeOut 0.3s ease forwards;
+}
+
+@keyframes brilliantFadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 1100px) {
+    :root { --larghezza-box: 70vw; }
+}
+
+@media (max-width: 768px), (max-height: 520px) {
+    .testoInizioFine {
+        height: auto;
+        min-height: 70vh;
+        padding: 24px 0;
+    }
+
+    .testoInizioFine .testo { overflow-y: visible; }
+}
+
+@media (max-width: 768px) {
+    :root { --larghezza-box: 92vw; }
+
+    .testoInizioFine .testo {
+        width: 88%;
+        margin: 16px 0;
+    }
+
+    .testoInizioFine button { font-size: 1.2rem; }
+
+    #foto {
+        float: none;
+        display: block;
+        width: 60%;
+        max-width: 220px;
+        margin: 0 auto 12px;
+    }
+
+    .parteSopra {
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    #titolo { font-size: 1.4rem; }
+    #punteggio {
+        font-size: 1.1rem;
+        padding: 8px 14px;
+        white-space: nowrap;
+    }
+
+    #argomento { font-size: 1.15rem; margin-bottom: 1.5vh; }
+    #testo { margin: 3vh 0; font-size: 1.1rem; }
+    #domanda { font-size: 1.15rem; }
+
+    .risposta {
+        flex-direction: column;
+        gap: 12px;
+    }
+    #risposta {
+        width: 100%;
+        max-width: 420px;
+        height: 48px;
+        font-size: 1rem;
+    }
+    #modulo button {
+        width: 100%;
+        max-width: 420px;
+        padding: 14px;
+    }
+    
+    /* Popup responsive */
+    .brilliant-popup {
+        padding: 20px;
+        max-width: 300px;
+    }
+    .brilliant-testo {
+        font-size: 20px;
+    }
+}
