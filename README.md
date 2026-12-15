@@ -86,7 +86,7 @@ I contenuti (testi, domande, soluzioni, consigli) sono separati dal codice in `s
 
 ## 🤖 Uso dell'intelligenza artificiale
 
-**Strumenti usati:** Claude (Anthropic), ChatGPT e Kimi
+**Strumenti usati:** Claude (Anthropic), ChatGPT, Kimi e DeepSeek
 
 **Per cosa:**
 - Revisione del repository rispetto alla traccia, con elenco degli errori da correggere;

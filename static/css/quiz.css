@@ -15,7 +15,11 @@ body{
 
 /* ---------- Introduzione ---------- */
 .testoInizioFine{
-    height: 70vh;
+    /* La card cresce con il testo: con un'altezza fissa (70vh) su schermi
+       bassi il testo finiva in uno scroll interno e i bottoni sbordavano. */
+    height: auto;
+    min-height: 70vh;
+    padding: 24px 0;
     width: var(--larghezza-box);
     background-color: var(--main-blue);
     border-radius: 3vh;
@@ -38,8 +42,14 @@ body{
     display: block;
     width: 90%;
     min-height: 0;
-    overflow-y: auto;    
+    overflow-y: visible;
     text-align: left;
+}
+
+/* Titolo e bottone non devono mai essere schiacciati dal flex */
+.testoInizioFine > h1,
+.testoInizioFine > button {
+    flex-shrink: 0;
 }
 
 .testoInizioFine button{
@@ -242,16 +252,6 @@ body .corpo{
 
 @media (max-width: 1100px) {
     :root { --larghezza-box: 70vw; }
-}
-
-@media (max-width: 768px), (max-height: 520px) {
-    .testoInizioFine {
-        height: auto;
-        min-height: 70vh;
-        padding: 24px 0;
-    }
-
-    .testoInizioFine .testo { overflow-y: visible; }
 }
 
 @media (max-width: 768px) {
