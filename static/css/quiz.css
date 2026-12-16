@@ -219,6 +219,7 @@ body .corpo{
     color: var(--main-blue);
     letter-spacing: 3px;
     text-transform: uppercase;
+    white-space: pre-line;
 }
 
 @keyframes brilliantFadeIn {

@@ -117,7 +117,7 @@ function mostraPopupBrillante(sbagli) {
   
   const testoPopup = document.createElement('div');
   testoPopup.className = 'brilliant-testo';
-  testoPopup.textContent = tipo.toUpperCase() +"(" + punteggi[sbagli] + " punti)";
+  testoPopup.textContent = tipo.toUpperCase() +"\n(" + punteggi[sbagli] + " punti)";
   
   popup.appendChild(img);
   popup.appendChild(testoPopup);
