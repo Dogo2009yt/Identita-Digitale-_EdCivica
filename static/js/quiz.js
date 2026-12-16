@@ -30,6 +30,8 @@ document.getElementById("modulo").onsubmit = (evento) => {
     caricaCapitolo();
   } else {
     errore.textContent = "Sbagliato, riprova.";
+    let audio = new Audio("../static/audio/errore.mp3");
+    audio.play().catch(err => console.log("Audio non riprodotto:", err));
     if (sbagli < 4) sbagli++;
   }
 };
@@ -50,10 +52,10 @@ indizio.onclick = () => {
 }
 
 //--- AGGIUNTA PUNTI E AGGIORNAMENTO NEL DOM ---
-function aggiornaPunteggio(){
+function aggiornaPunteggio() {
   punteggio += punteggi[sbagli];
   sbagli = 0;
-  if (richiesto){
+  if (richiesto) {
     punteggio -= penalitaIndizio;
     richiesto = false;
   }
@@ -62,8 +64,8 @@ function aggiornaPunteggio(){
 }
 
 //--- AGGIORNAMENTO DOM PER IL CAPITOLO NUOVO ---
-function caricaCapitolo(){
-  if (attuale == 6){
+function caricaCapitolo() {
+  if (attuale == 6) {
     document.getElementById("quiz").hidden = true;
     document.getElementById("epilogo").hidden = false;
     creaChecklist();
@@ -86,7 +88,7 @@ function aggiornaBarra(completate, totale = scene.length) {
   document.querySelector('#completate').textContent = completate;
 }
 
-vediConsigli.onclick = () =>{
+vediConsigli.onclick = () => {
   creaChecklist();
   document.getElementById("epilogo").hidden = true;
   document.getElementById("consigli").hidden = false;
@@ -104,26 +106,34 @@ function creaChecklist() {
 function mostraPopupBrillante(sbagli) {
   const tipi = ['brilliant', 'great', 'ok', 'bad', 'blunder'];
   const tipo = tipi[Math.min(sbagli, 4)];
-  
+
+  if (tipo == "brilliant") {
+    let audio = new Audio("../static/audio/brilliant_audio.mp3");
+    audio.play().catch(err => console.log("Audio non riprodotto:", err));
+  } else if (tipo == "ok") {
+    let audio = new Audio("../static/audio/mancaQualcosa.mp3");
+    audio.play().catch(err => console.log("Audio non riprodotto:", err));
+  }
+
   const overlay = document.createElement('div');
   overlay.className = 'brilliant-overlay';
-  
+
   const popup = document.createElement('div');
   popup.className = 'brilliant-popup';
-  
+
   const img = document.createElement('img');
   img.src = `../static/img/${tipo}.png`;
   img.alt = tipo;
-  
+
   const testoPopup = document.createElement('div');
   testoPopup.className = 'brilliant-testo';
-  testoPopup.textContent = tipo.toUpperCase() +"\n(" + punteggi[sbagli] + " punti)";
-  
+  testoPopup.textContent = tipo.toUpperCase() + "\n(" + punteggi[sbagli] + " punti)";
+
   popup.appendChild(img);
   popup.appendChild(testoPopup);
   overlay.appendChild(popup);
   document.body.appendChild(overlay);
-  
+
   setTimeout(() => {
     overlay.classList.add('brilliant-fade-out');
     setTimeout(() => overlay.remove(), 300);
