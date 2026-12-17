@@ -30,7 +30,7 @@ document.getElementById("modulo").onsubmit = (evento) => {
     caricaCapitolo();
   } else {
     errore.textContent = "Sbagliato, riprova.";
-    let audio = new Audio("../static/audio/errore.mp3");
+    let audio = new Audio("../static/audio/oof.mp3");
     audio.play().catch(err => console.log("Audio non riprodotto:", err));
     if (sbagli < 4) sbagli++;
   }
@@ -113,7 +113,10 @@ function mostraPopupBrillante(sbagli) {
   } else if (tipo == "ok") {
     let audio = new Audio("../static/audio/mancaQualcosa.mp3");
     audio.play().catch(err => console.log("Audio non riprodotto:", err));
-  }
+  } else if (tipo == "blunder") {
+    let audio = new Audio("../static/audio/emotional_damage.mp3");
+    audio.play().catch(err => console.log("Audio non riprodotto:", err));
+  } 
 
   const overlay = document.createElement('div');
   overlay.className = 'brilliant-overlay';
